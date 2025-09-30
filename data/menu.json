@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Grilled Chicken Salad",
+    "category": "Main",
+    "price": 180,
+    "calories": 250,
+    "protein": 30,
+    "carbs": 10,
+    "fat": 8
+  },
+  {
+    "name": "Veggie Wrap",
+    "category": "Main",
+    "price": 150,
+    "calories": 300,
+    "protein": 12,
+    "carbs": 40,
+    "fat": 10
+  },
+  {
+    "name": "Fruit Smoothie",
+    "category": "Beverage",
+    "price": 120,
+    "calories": 180,
+    "protein": 5,
+    "carbs": 35,
+    "fat": 2
+  },
+  {
+    "name": "Paneer Tikka",
+    "category": "Starter",
+    "price": 160,
+    "calories": 320,
+    "protein": 20,
+    "carbs": 15,
+    "fat": 18
+  }
+]
